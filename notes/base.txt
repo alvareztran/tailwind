@@ -1,0 +1,1 @@
+- Tailwind sẽ xóa hết tất cả các thuộc tính mặc định của trình duyệt
